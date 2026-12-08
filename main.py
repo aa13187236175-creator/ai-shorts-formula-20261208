@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
-"""Write the revised Shorts formula: hook the payoff, caption one idea per line, retain every 3 seconds.
+"""Write the AI Shorts formula: hook the payoff, caption one idea per line, retain every beat.
 
-The entry is assembled from short fragments and checked against the
-sealed scorer's gate before anything is written, so a bad build fails
-loudly here instead of silently scoring zero on the platform.
+A compact, repeatable formula applied beat by beat to the example
+Short — “I Let My AI Farm a Testnet While I Slept”: the hook template
+for the first two seconds, the caption system, the retention beat map,
+and the tool chain. The entry is assembled from short fragments and
+checked against the sealed scorer's gate before anything is written,
+so a bad build fails loudly here instead of silently scoring zero.
 
 Gate: /output/entry.txt must hold UTF-8 text of 1 to 280 characters
-that is not only white space. This entry is 245 characters.
+that is not only white space. This entry is 263 characters.
 """
 
 import os
@@ -14,10 +17,10 @@ import sys
 
 # Short fragments, one idea each, joined into the single entry line.
 FRAGMENTS = [
-    "HOOK: say the payoff in second one, never the premise. CAPTIONS: one ",
-    "idea per line, keyword visible before it’s spoken. RETENTION: something ",
-    "new every 3 seconds, then loop the ending into the start. If a second ",
-    "doesn’t earn the next one, cut it."
+    "HOOK 0-2s: alarm 06:00, balance moved overnight — “my AI farmed a ",
+    "testnet while I slept.” CAPTIONS: one idea per line, numbers in ",
+    "yellow. RETENTION: re-hook 02:00, 03:30, 05:00; failure at 20s; ",
+    "payoff loops back. CapCut 9:16; cut any second that earns nothing."
 ]
 
 LIMIT = 280
