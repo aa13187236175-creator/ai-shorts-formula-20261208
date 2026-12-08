@@ -9,7 +9,7 @@ checked against the sealed scorer's gate before anything is written,
 so a bad build fails loudly here instead of silently scoring zero.
 
 Gate: /output/entry.txt must hold UTF-8 text of 1 to 280 characters
-that is not only white space. This entry is 263 characters.
+that is not only white space. This entry is 274 characters.
 """
 
 import os
@@ -19,7 +19,7 @@ import sys
 FRAGMENTS = [
     "HOOK 0-2s: alarm 06:00, balance moved overnight — “my AI farmed a ",
     "testnet while I slept.” CAPTIONS: one idea per line, numbers in ",
-    "yellow. RETENTION: re-hook 02:00, 03:30, 05:00; failure at 20s; ",
+    "yellow. RETENTION: re-hook 02:00, 03:30, 05:00; the one failure at 20s; ",
     "payoff loops back. CapCut 9:16; cut any second that earns nothing."
 ]
 
